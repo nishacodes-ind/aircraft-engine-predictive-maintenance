@@ -1,0 +1,14 @@
+Dataset attribution
+
+The bundled CMAPSSData.zip and extracted NASA C-MAPSS text files are from:
+NASA Diagnostics and Prognostics Group, PCoE Turbofan Engine Degradation Simulation,
+Zenodo (2025), https://zenodo.org/records/15346912,
+DOI: 10.5281/zenodo.15346912, licensed CC BY 4.0.
+
+Original dataset citation:
+A. Saxena and K. Goebel (2008), "Turbofan Engine Degradation Simulation Data Set",
+NASA Prognostics Data Repository, NASA Ames Research Center.
+NASA PCoE repository: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/
+
+This project includes the attribution to preserve credit. Consult the source record
+for the full license text and applicable reuse terms.

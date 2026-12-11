@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+tmp/
+*.pyc
+.ipynb_checkpoints/
+/Aircraft_Engine_Predictive_Maintenance/
